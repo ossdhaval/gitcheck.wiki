@@ -14,7 +14,7 @@ If you are new to Janssen, then you can start with our [good first issues list](
 
 If you need Janssen installation to test out your fix, here are the [steps](https://github.com/ossdhaval/gitcheck/wiki/How-to-Contribute#janssen-quick-install).
 
-There are many ways of contributing to Janssen. And it is not just limited to fixing issues and raising pull requests. Janssen welcomes you to raise issues, respond to queries, suggest new features, tell us your experience with Janssen, be it good or bad. All these are contributions towards making Janssen better.
+There are many ways of contributing to Janssen. And it is not just limited to fixing issues and raising pull requests. Janssen welcomes you to [raise issues](https://github.com/JanssenProject/home/blob/8abc4e177868a60b913f0895a7258d931518dc4d/CONTRIBUTING.md#issues), respond to queries, suggest new features, tell us your experience with Janssen, be it good or bad. All these are contributions towards making Janssen better.
 
 # Janssen quick install
 
