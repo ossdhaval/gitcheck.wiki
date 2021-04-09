@@ -10,7 +10,7 @@ and post messages there.
 
 First contribution is the hardest one to make. But not with our [good first issues list](https://github.com/JanssenProject/home/labels/good%20first%20issue) These are issues where you can easily contribute and community member will guide and support your contribution as always.
 
-If you need Janssen installation to test out your fix, here are the steps.
+If you need Janssen installation to test out your fix, here are the [steps](https://github.com/ossdhaval/gitcheck/wiki/How-to-Contribute#janssen-quick-install).
 
 # Contribution guidelines
 
